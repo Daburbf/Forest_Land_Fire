@@ -1,7 +1,5 @@
 # Deteksi dan Analisis Area Terbakar Karhutla Kalimantan 2026 (Sentinel-2 L2A)
 
-Proyek Tugas Besar Mata Kuliah **Pengolahan Citra Digital (PCD — 3 SKS)**, Program Studi Informatika, Fakultas Sains dan Teknologi Informasi, **Institut Teknologi Kalimantan (ITK)** — Semester Gasal 2026/2027 (Topik 01: Kebakaran Hutan dan Lahan Kalimantan).
-
 ---
 
 ## Rumusan Masalah Terukur
