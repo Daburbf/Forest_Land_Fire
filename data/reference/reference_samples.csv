@@ -1,0 +1,159 @@
+sample_id,label,class_name,landcover_type,spatial_block,row_20m,col_20m,utm_x,utm_y,lon,lat,evidence,confidence
+REF_001,0,Unburned,unburned_forest,B00,20,22,413690.0,9790690.0,110.223957,-1.893512,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_002,0,Unburned,unburned_forest,B00,177,153,416310.0,9787550.0,110.2475,-1.921928,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_003,0,Unburned,unburned_forest,B00,137,73,414710.0,9788350.0,110.233118,-1.914684,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_004,0,Unburned,unburned_forest,B00,49,40,414050.0,9790110.0,110.227191,-1.89876,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_005,1,Burned,burned_peatland,B01,55,410,421450.0,9789990.0,110.293723,-1.899874,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_006,1,Burned,burned_peatland,B01,36,301,419270.0,9790370.0,110.274124,-1.896428,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_007,1,Burned,burned_peatland,B01,35,304,419330.0,9790390.0,110.274664,-1.896248,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_008,1,Burned,burned_peatland,B01,94,411,421470.0,9789210.0,110.2939,-1.90693,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_009,1,Burned,burned_peatland,B01,128,404,421330.0,9788530.0,110.292639,-1.913082,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_010,0,Unburned,unburned_forest,B01,98,247,418190.0,9789130.0,110.26441,-1.907642,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_011,0,Unburned,unburned_forest,B01,146,303,419310.0,9788170.0,110.274476,-1.916331,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_012,0,Unburned,unburned_forest,B01,56,356,420370.0,9789970.0,110.284013,-1.900051,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_013,0,Unburned,unburned_forest,B01,187,340,420050.0,9787350.0,110.281126,-1.923752,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_014,0,Unburned,unburned_bare_cleared,B01,194,392,421090.0,9787210.0,110.290476,-1.925022,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_015,0,Unburned,unburned_bare_cleared,B01,82,388,421010.0,9789450.0,110.289765,-1.904758,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_016,1,Burned,burned_peatland,B02,150,508,423410.0,9788090.0,110.311339,-1.91707,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_017,1,Burned,burned_peatland,B02,156,497,423190.0,9787970.0,110.30936,-1.918155,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_018,1,Burned,burned_peatland,B02,174,638,426010.0,9787610.0,110.334714,-1.921421,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_019,1,Burned,burned_peatland,B02,96,491,423070.0,9789170.0,110.308286,-1.907298,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_020,1,Burned,burned_peatland,B02,162,469,422630.0,9787850.0,110.304325,-1.919238,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_021,0,Unburned,unburned_forest,B02,109,601,425270.0,9788910.0,110.328065,-1.909658,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_022,0,Unburned,unburned_forest,B02,113,609,425430.0,9788830.0,110.329503,-1.910383,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_023,0,Unburned,unburned_forest,B02,160,603,425310.0,9787890.0,110.328421,-1.918886,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_024,0,Unburned,unburned_forest,B02,164,565,424550.0,9787810.0,110.321588,-1.919607,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_025,0,Unburned,unburned_bare_cleared,B02,81,535,423950.0,9789470.0,110.316199,-1.904587,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_026,0,Unburned,unburned_bare_cleared,B02,29,591,425070.0,9790510.0,110.326273,-1.895183,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_027,1,Burned,burned_peatland,B03,106,773,428710.0,9788970.0,110.358995,-1.909127,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_028,1,Burned,burned_peatland,B03,19,735,427950.0,9790710.0,110.352167,-1.893384,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_029,1,Burned,burned_peatland,B03,119,774,428730.0,9788710.0,110.359174,-1.91148,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_030,1,Burned,burned_peatland,B03,151,715,427550.0,9788070.0,110.348562,-1.917265,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_031,1,Burned,burned_peatland,B03,105,769,428630.0,9788990.0,110.358276,-1.908946,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_032,0,Unburned,unburned_forest,B03,103,870,430650.0,9789030.0,110.376438,-1.908591,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_033,0,Unburned,unburned_forest,B03,142,830,429850.0,9788250.0,110.369242,-1.915645,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_034,0,Unburned,unburned_forest,B03,111,799,429230.0,9788870.0,110.36367,-1.910034,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_035,0,Unburned,unburned_forest,B03,82,780,428850.0,9789450.0,110.360255,-1.904785,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_036,0,Unburned,unburned_bare_cleared,B03,77,736,427970.0,9789550.0,110.352343,-1.903878,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_037,0,Unburned,unburned_bare_cleared,B03,197,871,430670.0,9787150.0,110.376611,-1.925599,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_038,1,Burned,burned_peatland,B10,402,147,416190.0,9783050.0,110.246403,-1.962636,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_039,1,Burned,burned_peatland,B10,354,168,416610.0,9784010.0,110.250184,-1.953953,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_040,1,Burned,burned_peatland,B10,350,186,416970.0,9784090.0,110.253421,-1.953231,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_041,1,Burned,burned_peatland,B10,332,103,415310.0,9784450.0,110.238497,-1.949968,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_042,1,Burned,burned_peatland,B10,386,120,415650.0,9783370.0,110.241549,-1.959739,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_043,0,Unburned,unburned_forest,B10,323,172,416690.0,9784630.0,110.250905,-1.948345,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_044,0,Unburned,unburned_forest,B10,295,30,413850.0,9785190.0,110.225373,-1.943267,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_045,0,Unburned,unburned_forest,B10,317,49,414230.0,9784750.0,110.228788,-1.947249,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_046,0,Unburned,unburned_forest,B10,293,34,413930.0,9785230.0,110.226092,-1.942906,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_047,0,Unburned,unburned_bare_cleared,B10,386,170,416650.0,9783370.0,110.250541,-1.959743,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_048,0,Unburned,unburned_bare_cleared,B10,370,206,417370.0,9783690.0,110.257016,-1.956851,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_049,1,Burned,burned_peatland,B11,376,401,421270.0,9783570.0,110.292081,-1.957952,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_050,1,Burned,burned_peatland,B11,248,362,420490.0,9786130.0,110.285077,-1.93479,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_051,1,Burned,burned_peatland,B11,245,357,420390.0,9786190.0,110.284179,-1.934247,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_052,1,Burned,burned_peatland,B11,313,317,419590.0,9784830.0,110.27698,-1.946547,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_053,1,Burned,burned_peatland,B11,294,394,421130.0,9785210.0,110.290828,-1.943115,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_054,0,Unburned,unburned_forest,B11,258,294,419130.0,9785930.0,110.272849,-1.936594,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_055,0,Unburned,unburned_forest,B11,317,256,418370.0,9784750.0,110.266011,-1.947266,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_056,0,Unburned,unburned_forest,B11,348,396,421170.0,9784130.0,110.291184,-1.952886,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_057,0,Unburned,unburned_forest,B11,298,288,419010.0,9785130.0,110.271767,-1.943831,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_058,0,Unburned,unburned_bare_cleared,B11,329,377,420790.0,9784510.0,110.287769,-1.949447,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_059,0,Unburned,unburned_bare_cleared,B11,312,368,420610.0,9784850.0,110.286152,-1.94637,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_060,1,Burned,burned_peatland,B12,359,643,426110.0,9783910.0,110.3356,-1.954894,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_061,1,Burned,burned_peatland,B12,239,606,425370.0,9786310.0,110.328955,-1.93318,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_062,1,Burned,burned_peatland,B12,270,562,424490.0,9785690.0,110.321041,-1.938785,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_063,1,Burned,burned_peatland,B12,273,603,425310.0,9785630.0,110.328413,-1.939331,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_064,1,Burned,burned_peatland,B12,269,527,423790.0,9785710.0,110.314747,-1.938602,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_065,0,Unburned,unburned_forest,B12,419,567,424590.0,9782710.0,110.321929,-1.965745,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_066,0,Unburned,unburned_forest,B12,389,483,422910.0,9783310.0,110.306826,-1.96031,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_067,0,Unburned,unburned_forest,B12,376,622,425690.0,9783570.0,110.331822,-1.957969,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_068,0,Unburned,unburned_forest,B12,404,475,422750.0,9783010.0,110.305386,-1.963024,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_069,0,Unburned,unburned_bare_cleared,B12,238,558,424410.0,9786330.0,110.320324,-1.932995,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_070,0,Unburned,unburned_bare_cleared,B12,307,523,423710.0,9784950.0,110.314025,-1.945477,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_071,1,Burned,burned_peatland,B13,305,700,427250.0,9784990.0,110.345854,-1.945128,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_072,1,Burned,burned_peatland,B13,326,696,427170.0,9784570.0,110.345133,-1.948927,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_073,1,Burned,burned_peatland,B13,345,789,429030.0,9784190.0,110.361856,-1.952371,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_074,1,Burned,burned_peatland,B13,327,783,428910.0,9784550.0,110.360778,-1.949114,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_075,1,Burned,burned_peatland,B13,348,695,427150.0,9784130.0,110.344952,-1.952908,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_076,0,Unburned,unburned_forest,B13,364,828,429810.0,9783810.0,110.368868,-1.955812,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_077,0,Unburned,unburned_forest,B13,355,799,429230.0,9783990.0,110.363653,-1.954181,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_078,0,Unburned,unburned_forest,B13,274,809,429430.0,9785610.0,110.365457,-1.939526,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_079,0,Unburned,unburned_forest,B13,424,848,430210.0,9782610.0,110.37246,-1.966669,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_080,0,Unburned,unburned_bare_cleared,B13,283,710,427450.0,9785430.0,110.347654,-1.941148,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_081,0,Unburned,unburned_bare_cleared,B13,281,751,428270.0,9785470.0,110.355027,-1.940789,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_082,1,Burned,burned_peatland,B20,550,46,414170.0,9780090.0,110.228229,-1.989405,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_083,1,Burned,burned_peatland,B20,573,56,414370.0,9779630.0,110.230025,-1.993567,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_084,1,Burned,burned_peatland,B20,489,85,414950.0,9781310.0,110.235247,-1.978372,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_085,1,Burned,burned_peatland,B20,577,24,413730.0,9779550.0,110.22427,-1.994288,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_086,1,Burned,burned_peatland,B20,556,60,414450.0,9779970.0,110.230746,-1.990492,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_087,0,Unburned,unburned_forest,B20,595,88,415010.0,9779190.0,110.235778,-1.99755,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_088,0,Unburned,unburned_forest,B20,643,188,417010.0,9778230.0,110.253757,-2.006243,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_089,0,Unburned,unburned_forest,B20,547,159,416430.0,9780150.0,110.248549,-1.988872,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_090,0,Unburned,unburned_forest,B20,635,32,413890.0,9778390.0,110.225704,-2.004783,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_091,0,Unburned,unburned_bare_cleared,B20,458,98,415210.0,9781930.0,110.237587,-1.972764,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_092,0,Unburned,unburned_bare_cleared,B20,471,76,414770.0,9781670.0,110.23363,-1.975114,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_093,1,Burned,burned_peatland,B21,598,424,421730.0,9779130.0,110.2962,-1.99812,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_094,1,Burned,burned_peatland,B21,617,425,421750.0,9778750.0,110.296378,-2.001558,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_095,1,Burned,burned_peatland,B21,633,414,421530.0,9778430.0,110.294399,-2.004452,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_096,1,Burned,burned_peatland,B21,645,383,420910.0,9778190.0,110.288823,-2.006621,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_097,1,Burned,burned_peatland,B21,619,402,421290.0,9778710.0,110.292242,-2.001918,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_098,0,Unburned,unburned_forest,B21,521,241,418070.0,9780670.0,110.263297,-1.984174,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_099,0,Unburned,unburned_forest,B21,614,288,419010.0,9778810.0,110.271742,-2.001005,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_100,0,Unburned,unburned_forest,B21,459,375,420750.0,9781910.0,110.287399,-1.972967,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_101,0,Unburned,unburned_forest,B21,563,357,420390.0,9779830.0,110.284154,-1.991783,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_102,0,Unburned,unburned_bare_cleared,B21,467,251,418270.0,9781750.0,110.2651,-1.974405,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_103,0,Unburned,unburned_bare_cleared,B21,465,237,417990.0,9781790.0,110.262583,-1.974042,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_104,1,Burned,burned_peatland,B22,636,510,423450.0,9778370.0,110.311662,-2.005002,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_105,1,Burned,burned_peatland,B22,486,556,424370.0,9781370.0,110.319946,-1.977866,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_106,1,Burned,burned_peatland,B22,538,523,423710.0,9780330.0,110.314008,-1.987272,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_107,1,Burned,burned_peatland,B22,632,516,423570.0,9778450.0,110.312742,-2.004279,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_108,1,Burned,burned_peatland,B22,588,514,423530.0,9779330.0,110.312385,-1.996318,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_109,0,Unburned,unburned_forest,B22,494,473,422710.0,9781210.0,110.30502,-1.979307,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_110,0,Unburned,unburned_forest,B22,594,557,424390.0,9779210.0,110.320118,-1.997407,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_111,0,Unburned,unburned_forest,B22,618,644,426130.0,9778730.0,110.335761,-2.001756,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_112,0,Unburned,unburned_forest,B22,600,613,425510.0,9779090.0,110.330188,-1.998497,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_113,1,Burned,burned_peatland,B23,637,788,429010.0,9778350.0,110.361656,-2.005204,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_114,1,Burned,burned_peatland,B23,623,751,428270.0,9778630.0,110.355003,-2.002668,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_115,1,Burned,burned_peatland,B23,543,818,429610.0,9780230.0,110.367057,-1.988198,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_116,1,Burned,burned_peatland,B23,621,759,428430.0,9778670.0,110.356442,-2.002307,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_117,1,Burned,burned_peatland,B23,646,793,429110.0,9778170.0,110.362554,-2.006832,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_118,0,Unburned,unburned_forest,B23,527,703,427310.0,9780550.0,110.346378,-1.985295,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_119,0,Unburned,unburned_forest,B23,471,766,428570.0,9781670.0,110.357711,-1.975167,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_120,0,Unburned,unburned_forest,B23,471,778,428810.0,9781670.0,110.359869,-1.975168,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_121,0,Unburned,unburned_forest,B23,552,765,428550.0,9780050.0,110.357526,-1.989823,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_122,0,Unburned,unburned_bare_cleared,B23,470,752,428290.0,9781690.0,110.355194,-1.974985,Pre-existing bare/cleared land visible in July 2026 pre-fire composite,High
+REF_123,1,Burned,burned_peatland,B30,769,42,414090.0,9775710.0,110.227491,-2.029028,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_124,1,Burned,burned_peatland,B30,757,42,414090.0,9775950.0,110.227492,-2.026857,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_125,1,Burned,burned_peatland,B30,807,60,414450.0,9774950.0,110.230725,-2.035905,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_126,1,Burned,burned_peatland,B30,705,17,413590.0,9776990.0,110.223001,-2.017446,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_127,1,Burned,burned_peatland,B30,806,31,413870.0,9774970.0,110.22551,-2.035721,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_128,0,Unburned,unburned_forest,B30,720,183,416910.0,9776690.0,110.252851,-2.020174,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_129,0,Unburned,unburned_forest,B30,832,182,416890.0,9774450.0,110.252662,-2.040438,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_130,0,Unburned,unburned_forest,B30,825,118,415610.0,9774590.0,110.241153,-2.039166,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_131,0,Unburned,unburned_forest,B30,682,87,414990.0,9777450.0,110.235591,-2.013291,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_132,1,Burned,burned_peatland,B31,750,383,420910.0,9776090.0,110.288815,-2.025619,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_133,1,Burned,burned_peatland,B31,738,355,420350.0,9776330.0,110.283781,-2.023445,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_134,1,Burned,burned_peatland,B31,742,308,419410.0,9776250.0,110.275328,-2.024165,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_135,1,Burned,burned_peatland,B31,724,426,421770.0,9776610.0,110.29655,-2.020918,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_136,1,Burned,burned_peatland,B31,791,331,419870.0,9775270.0,110.27946,-2.033033,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_137,0,Unburned,unburned_forest,B31,834,266,418570.0,9774410.0,110.267768,-2.040807,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_138,0,Unburned,unburned_forest,B31,819,329,419830.0,9774710.0,110.279099,-2.038098,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_139,0,Unburned,unburned_forest,B31,864,308,419410.0,9773810.0,110.275318,-2.046239,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_140,0,Unburned,unburned_forest,B31,723,247,418190.0,9776630.0,110.26436,-2.020722,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_141,1,Burned,burned_peatland,B32,842,471,422670.0,9774250.0,110.304633,-2.042271,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_142,1,Burned,burned_peatland,B32,838,632,425890.0,9774330.0,110.333587,-2.04156,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_143,1,Burned,burned_peatland,B32,867,471,422670.0,9773750.0,110.304631,-2.046794,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_144,1,Burned,burned_peatland,B32,747,490,423050.0,9776150.0,110.308057,-2.025084,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_145,1,Burned,burned_peatland,B32,850,569,424630.0,9774090.0,110.322256,-2.043726,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_146,0,Unburned,unburned_forest,B32,758,596,425170.0,9775930.0,110.327119,-2.027082,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_147,0,Unburned,unburned_forest,B32,802,499,423230.0,9775050.0,110.309672,-2.035036,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_148,0,Unburned,unburned_forest,B32,694,483,422910.0,9777210.0,110.306803,-2.015494,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_149,0,Unburned,unburned_forest,B32,720,597,425190.0,9776690.0,110.327302,-2.020207,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_150,1,Burned,burned_peatland,B33,723,706,427370.0,9776630.0,110.346903,-2.020758,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_151,1,Burned,burned_peatland,B33,707,697,427190.0,9776950.0,110.345286,-2.017862,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_152,1,Burned,burned_peatland,B33,816,866,430570.0,9774770.0,110.37567,-2.037596,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_153,1,Burned,burned_peatland,B33,694,684,426930.0,9777210.0,110.342949,-2.015509,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_154,1,Burned,burned_peatland,B33,839,702,427290.0,9774310.0,110.346176,-2.041746,"Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",High
+REF_155,0,Unburned,unburned_forest,B33,847,845,430150.0,9774150.0,110.371892,-2.043204,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_156,0,Unburned,unburned_forest,B33,692,806,429370.0,9777250.0,110.364889,-2.015156,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_157,0,Unburned,unburned_forest,B33,792,768,428610.0,9775250.0,110.358048,-2.033247,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
+REF_158,0,Unburned,unburned_forest,B33,737,764,428530.0,9776350.0,110.357333,-2.023295,Persistent green vegetation in both pre-fire and post-fire SWIR composites,High
