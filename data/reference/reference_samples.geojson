@@ -1,0 +1,3639 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_001",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B00",
+        "row_20m": 20,
+        "col_20m": 22,
+        "utm_x": 413690.0,
+        "utm_y": 9790690.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.223957,
+          -1.893512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_002",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B00",
+        "row_20m": 177,
+        "col_20m": 153,
+        "utm_x": 416310.0,
+        "utm_y": 9787550.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2475,
+          -1.921928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_003",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B00",
+        "row_20m": 137,
+        "col_20m": 73,
+        "utm_x": 414710.0,
+        "utm_y": 9788350.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.233118,
+          -1.914684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_004",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B00",
+        "row_20m": 49,
+        "col_20m": 40,
+        "utm_x": 414050.0,
+        "utm_y": 9790110.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.227191,
+          -1.89876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_005",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B01",
+        "row_20m": 55,
+        "col_20m": 410,
+        "utm_x": 421450.0,
+        "utm_y": 9789990.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.293723,
+          -1.899874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_006",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B01",
+        "row_20m": 36,
+        "col_20m": 301,
+        "utm_x": 419270.0,
+        "utm_y": 9790370.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.274124,
+          -1.896428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_007",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B01",
+        "row_20m": 35,
+        "col_20m": 304,
+        "utm_x": 419330.0,
+        "utm_y": 9790390.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.274664,
+          -1.896248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_008",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B01",
+        "row_20m": 94,
+        "col_20m": 411,
+        "utm_x": 421470.0,
+        "utm_y": 9789210.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2939,
+          -1.90693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_009",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B01",
+        "row_20m": 128,
+        "col_20m": 404,
+        "utm_x": 421330.0,
+        "utm_y": 9788530.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.292639,
+          -1.913082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_010",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B01",
+        "row_20m": 98,
+        "col_20m": 247,
+        "utm_x": 418190.0,
+        "utm_y": 9789130.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.26441,
+          -1.907642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_011",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B01",
+        "row_20m": 146,
+        "col_20m": 303,
+        "utm_x": 419310.0,
+        "utm_y": 9788170.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.274476,
+          -1.916331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_012",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B01",
+        "row_20m": 56,
+        "col_20m": 356,
+        "utm_x": 420370.0,
+        "utm_y": 9789970.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.284013,
+          -1.900051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_013",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B01",
+        "row_20m": 187,
+        "col_20m": 340,
+        "utm_x": 420050.0,
+        "utm_y": 9787350.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.281126,
+          -1.923752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_014",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B01",
+        "row_20m": 194,
+        "col_20m": 392,
+        "utm_x": 421090.0,
+        "utm_y": 9787210.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.290476,
+          -1.925022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_015",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B01",
+        "row_20m": 82,
+        "col_20m": 388,
+        "utm_x": 421010.0,
+        "utm_y": 9789450.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.289765,
+          -1.904758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_016",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B02",
+        "row_20m": 150,
+        "col_20m": 508,
+        "utm_x": 423410.0,
+        "utm_y": 9788090.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.311339,
+          -1.91707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_017",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B02",
+        "row_20m": 156,
+        "col_20m": 497,
+        "utm_x": 423190.0,
+        "utm_y": 9787970.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.30936,
+          -1.918155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_018",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B02",
+        "row_20m": 174,
+        "col_20m": 638,
+        "utm_x": 426010.0,
+        "utm_y": 9787610.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.334714,
+          -1.921421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_019",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B02",
+        "row_20m": 96,
+        "col_20m": 491,
+        "utm_x": 423070.0,
+        "utm_y": 9789170.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.308286,
+          -1.907298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_020",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B02",
+        "row_20m": 162,
+        "col_20m": 469,
+        "utm_x": 422630.0,
+        "utm_y": 9787850.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.304325,
+          -1.919238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_021",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B02",
+        "row_20m": 109,
+        "col_20m": 601,
+        "utm_x": 425270.0,
+        "utm_y": 9788910.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.328065,
+          -1.909658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_022",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B02",
+        "row_20m": 113,
+        "col_20m": 609,
+        "utm_x": 425430.0,
+        "utm_y": 9788830.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.329503,
+          -1.910383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_023",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B02",
+        "row_20m": 160,
+        "col_20m": 603,
+        "utm_x": 425310.0,
+        "utm_y": 9787890.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.328421,
+          -1.918886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_024",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B02",
+        "row_20m": 164,
+        "col_20m": 565,
+        "utm_x": 424550.0,
+        "utm_y": 9787810.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.321588,
+          -1.919607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_025",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B02",
+        "row_20m": 81,
+        "col_20m": 535,
+        "utm_x": 423950.0,
+        "utm_y": 9789470.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.316199,
+          -1.904587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_026",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B02",
+        "row_20m": 29,
+        "col_20m": 591,
+        "utm_x": 425070.0,
+        "utm_y": 9790510.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.326273,
+          -1.895183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_027",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B03",
+        "row_20m": 106,
+        "col_20m": 773,
+        "utm_x": 428710.0,
+        "utm_y": 9788970.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.358995,
+          -1.909127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_028",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B03",
+        "row_20m": 19,
+        "col_20m": 735,
+        "utm_x": 427950.0,
+        "utm_y": 9790710.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.352167,
+          -1.893384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_029",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B03",
+        "row_20m": 119,
+        "col_20m": 774,
+        "utm_x": 428730.0,
+        "utm_y": 9788710.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.359174,
+          -1.91148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_030",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B03",
+        "row_20m": 151,
+        "col_20m": 715,
+        "utm_x": 427550.0,
+        "utm_y": 9788070.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.348562,
+          -1.917265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_031",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B03",
+        "row_20m": 105,
+        "col_20m": 769,
+        "utm_x": 428630.0,
+        "utm_y": 9788990.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.358276,
+          -1.908946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_032",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B03",
+        "row_20m": 103,
+        "col_20m": 870,
+        "utm_x": 430650.0,
+        "utm_y": 9789030.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.376438,
+          -1.908591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_033",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B03",
+        "row_20m": 142,
+        "col_20m": 830,
+        "utm_x": 429850.0,
+        "utm_y": 9788250.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.369242,
+          -1.915645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_034",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B03",
+        "row_20m": 111,
+        "col_20m": 799,
+        "utm_x": 429230.0,
+        "utm_y": 9788870.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36367,
+          -1.910034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_035",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B03",
+        "row_20m": 82,
+        "col_20m": 780,
+        "utm_x": 428850.0,
+        "utm_y": 9789450.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.360255,
+          -1.904785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_036",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B03",
+        "row_20m": 77,
+        "col_20m": 736,
+        "utm_x": 427970.0,
+        "utm_y": 9789550.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.352343,
+          -1.903878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_037",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B03",
+        "row_20m": 197,
+        "col_20m": 871,
+        "utm_x": 430670.0,
+        "utm_y": 9787150.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.376611,
+          -1.925599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_038",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B10",
+        "row_20m": 402,
+        "col_20m": 147,
+        "utm_x": 416190.0,
+        "utm_y": 9783050.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.246403,
+          -1.962636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_039",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B10",
+        "row_20m": 354,
+        "col_20m": 168,
+        "utm_x": 416610.0,
+        "utm_y": 9784010.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.250184,
+          -1.953953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_040",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B10",
+        "row_20m": 350,
+        "col_20m": 186,
+        "utm_x": 416970.0,
+        "utm_y": 9784090.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.253421,
+          -1.953231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_041",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B10",
+        "row_20m": 332,
+        "col_20m": 103,
+        "utm_x": 415310.0,
+        "utm_y": 9784450.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.238497,
+          -1.949968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_042",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B10",
+        "row_20m": 386,
+        "col_20m": 120,
+        "utm_x": 415650.0,
+        "utm_y": 9783370.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.241549,
+          -1.959739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_043",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B10",
+        "row_20m": 323,
+        "col_20m": 172,
+        "utm_x": 416690.0,
+        "utm_y": 9784630.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.250905,
+          -1.948345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_044",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B10",
+        "row_20m": 295,
+        "col_20m": 30,
+        "utm_x": 413850.0,
+        "utm_y": 9785190.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.225373,
+          -1.943267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_045",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B10",
+        "row_20m": 317,
+        "col_20m": 49,
+        "utm_x": 414230.0,
+        "utm_y": 9784750.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.228788,
+          -1.947249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_046",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B10",
+        "row_20m": 293,
+        "col_20m": 34,
+        "utm_x": 413930.0,
+        "utm_y": 9785230.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.226092,
+          -1.942906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_047",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B10",
+        "row_20m": 386,
+        "col_20m": 170,
+        "utm_x": 416650.0,
+        "utm_y": 9783370.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.250541,
+          -1.959743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_048",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B10",
+        "row_20m": 370,
+        "col_20m": 206,
+        "utm_x": 417370.0,
+        "utm_y": 9783690.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.257016,
+          -1.956851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_049",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B11",
+        "row_20m": 376,
+        "col_20m": 401,
+        "utm_x": 421270.0,
+        "utm_y": 9783570.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.292081,
+          -1.957952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_050",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B11",
+        "row_20m": 248,
+        "col_20m": 362,
+        "utm_x": 420490.0,
+        "utm_y": 9786130.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.285077,
+          -1.93479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_051",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B11",
+        "row_20m": 245,
+        "col_20m": 357,
+        "utm_x": 420390.0,
+        "utm_y": 9786190.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.284179,
+          -1.934247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_052",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B11",
+        "row_20m": 313,
+        "col_20m": 317,
+        "utm_x": 419590.0,
+        "utm_y": 9784830.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.27698,
+          -1.946547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_053",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B11",
+        "row_20m": 294,
+        "col_20m": 394,
+        "utm_x": 421130.0,
+        "utm_y": 9785210.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.290828,
+          -1.943115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_054",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B11",
+        "row_20m": 258,
+        "col_20m": 294,
+        "utm_x": 419130.0,
+        "utm_y": 9785930.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.272849,
+          -1.936594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_055",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B11",
+        "row_20m": 317,
+        "col_20m": 256,
+        "utm_x": 418370.0,
+        "utm_y": 9784750.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.266011,
+          -1.947266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_056",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B11",
+        "row_20m": 348,
+        "col_20m": 396,
+        "utm_x": 421170.0,
+        "utm_y": 9784130.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.291184,
+          -1.952886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_057",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B11",
+        "row_20m": 298,
+        "col_20m": 288,
+        "utm_x": 419010.0,
+        "utm_y": 9785130.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.271767,
+          -1.943831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_058",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B11",
+        "row_20m": 329,
+        "col_20m": 377,
+        "utm_x": 420790.0,
+        "utm_y": 9784510.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.287769,
+          -1.949447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_059",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B11",
+        "row_20m": 312,
+        "col_20m": 368,
+        "utm_x": 420610.0,
+        "utm_y": 9784850.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.286152,
+          -1.94637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_060",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B12",
+        "row_20m": 359,
+        "col_20m": 643,
+        "utm_x": 426110.0,
+        "utm_y": 9783910.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3356,
+          -1.954894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_061",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B12",
+        "row_20m": 239,
+        "col_20m": 606,
+        "utm_x": 425370.0,
+        "utm_y": 9786310.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.328955,
+          -1.93318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_062",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B12",
+        "row_20m": 270,
+        "col_20m": 562,
+        "utm_x": 424490.0,
+        "utm_y": 9785690.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.321041,
+          -1.938785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_063",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B12",
+        "row_20m": 273,
+        "col_20m": 603,
+        "utm_x": 425310.0,
+        "utm_y": 9785630.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.328413,
+          -1.939331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_064",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B12",
+        "row_20m": 269,
+        "col_20m": 527,
+        "utm_x": 423790.0,
+        "utm_y": 9785710.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.314747,
+          -1.938602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_065",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B12",
+        "row_20m": 419,
+        "col_20m": 567,
+        "utm_x": 424590.0,
+        "utm_y": 9782710.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.321929,
+          -1.965745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_066",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B12",
+        "row_20m": 389,
+        "col_20m": 483,
+        "utm_x": 422910.0,
+        "utm_y": 9783310.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.306826,
+          -1.96031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_067",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B12",
+        "row_20m": 376,
+        "col_20m": 622,
+        "utm_x": 425690.0,
+        "utm_y": 9783570.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.331822,
+          -1.957969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_068",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B12",
+        "row_20m": 404,
+        "col_20m": 475,
+        "utm_x": 422750.0,
+        "utm_y": 9783010.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.305386,
+          -1.963024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_069",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B12",
+        "row_20m": 238,
+        "col_20m": 558,
+        "utm_x": 424410.0,
+        "utm_y": 9786330.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.320324,
+          -1.932995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_070",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B12",
+        "row_20m": 307,
+        "col_20m": 523,
+        "utm_x": 423710.0,
+        "utm_y": 9784950.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.314025,
+          -1.945477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_071",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B13",
+        "row_20m": 305,
+        "col_20m": 700,
+        "utm_x": 427250.0,
+        "utm_y": 9784990.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.345854,
+          -1.945128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_072",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B13",
+        "row_20m": 326,
+        "col_20m": 696,
+        "utm_x": 427170.0,
+        "utm_y": 9784570.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.345133,
+          -1.948927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_073",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B13",
+        "row_20m": 345,
+        "col_20m": 789,
+        "utm_x": 429030.0,
+        "utm_y": 9784190.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.361856,
+          -1.952371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_074",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B13",
+        "row_20m": 327,
+        "col_20m": 783,
+        "utm_x": 428910.0,
+        "utm_y": 9784550.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.360778,
+          -1.949114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_075",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B13",
+        "row_20m": 348,
+        "col_20m": 695,
+        "utm_x": 427150.0,
+        "utm_y": 9784130.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.344952,
+          -1.952908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_076",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B13",
+        "row_20m": 364,
+        "col_20m": 828,
+        "utm_x": 429810.0,
+        "utm_y": 9783810.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.368868,
+          -1.955812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_077",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B13",
+        "row_20m": 355,
+        "col_20m": 799,
+        "utm_x": 429230.0,
+        "utm_y": 9783990.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.363653,
+          -1.954181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_078",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B13",
+        "row_20m": 274,
+        "col_20m": 809,
+        "utm_x": 429430.0,
+        "utm_y": 9785610.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.365457,
+          -1.939526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_079",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B13",
+        "row_20m": 424,
+        "col_20m": 848,
+        "utm_x": 430210.0,
+        "utm_y": 9782610.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37246,
+          -1.966669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_080",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B13",
+        "row_20m": 283,
+        "col_20m": 710,
+        "utm_x": 427450.0,
+        "utm_y": 9785430.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.347654,
+          -1.941148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_081",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B13",
+        "row_20m": 281,
+        "col_20m": 751,
+        "utm_x": 428270.0,
+        "utm_y": 9785470.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.355027,
+          -1.940789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_082",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B20",
+        "row_20m": 550,
+        "col_20m": 46,
+        "utm_x": 414170.0,
+        "utm_y": 9780090.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.228229,
+          -1.989405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_083",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B20",
+        "row_20m": 573,
+        "col_20m": 56,
+        "utm_x": 414370.0,
+        "utm_y": 9779630.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.230025,
+          -1.993567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_084",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B20",
+        "row_20m": 489,
+        "col_20m": 85,
+        "utm_x": 414950.0,
+        "utm_y": 9781310.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.235247,
+          -1.978372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_085",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B20",
+        "row_20m": 577,
+        "col_20m": 24,
+        "utm_x": 413730.0,
+        "utm_y": 9779550.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.22427,
+          -1.994288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_086",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B20",
+        "row_20m": 556,
+        "col_20m": 60,
+        "utm_x": 414450.0,
+        "utm_y": 9779970.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.230746,
+          -1.990492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_087",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B20",
+        "row_20m": 595,
+        "col_20m": 88,
+        "utm_x": 415010.0,
+        "utm_y": 9779190.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.235778,
+          -1.99755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_088",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B20",
+        "row_20m": 643,
+        "col_20m": 188,
+        "utm_x": 417010.0,
+        "utm_y": 9778230.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.253757,
+          -2.006243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_089",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B20",
+        "row_20m": 547,
+        "col_20m": 159,
+        "utm_x": 416430.0,
+        "utm_y": 9780150.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.248549,
+          -1.988872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_090",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B20",
+        "row_20m": 635,
+        "col_20m": 32,
+        "utm_x": 413890.0,
+        "utm_y": 9778390.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.225704,
+          -2.004783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_091",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B20",
+        "row_20m": 458,
+        "col_20m": 98,
+        "utm_x": 415210.0,
+        "utm_y": 9781930.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.237587,
+          -1.972764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_092",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B20",
+        "row_20m": 471,
+        "col_20m": 76,
+        "utm_x": 414770.0,
+        "utm_y": 9781670.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.23363,
+          -1.975114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_093",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B21",
+        "row_20m": 598,
+        "col_20m": 424,
+        "utm_x": 421730.0,
+        "utm_y": 9779130.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2962,
+          -1.99812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_094",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B21",
+        "row_20m": 617,
+        "col_20m": 425,
+        "utm_x": 421750.0,
+        "utm_y": 9778750.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.296378,
+          -2.001558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_095",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B21",
+        "row_20m": 633,
+        "col_20m": 414,
+        "utm_x": 421530.0,
+        "utm_y": 9778430.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.294399,
+          -2.004452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_096",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B21",
+        "row_20m": 645,
+        "col_20m": 383,
+        "utm_x": 420910.0,
+        "utm_y": 9778190.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.288823,
+          -2.006621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_097",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B21",
+        "row_20m": 619,
+        "col_20m": 402,
+        "utm_x": 421290.0,
+        "utm_y": 9778710.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.292242,
+          -2.001918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_098",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B21",
+        "row_20m": 521,
+        "col_20m": 241,
+        "utm_x": 418070.0,
+        "utm_y": 9780670.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.263297,
+          -1.984174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_099",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B21",
+        "row_20m": 614,
+        "col_20m": 288,
+        "utm_x": 419010.0,
+        "utm_y": 9778810.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.271742,
+          -2.001005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_100",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B21",
+        "row_20m": 459,
+        "col_20m": 375,
+        "utm_x": 420750.0,
+        "utm_y": 9781910.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.287399,
+          -1.972967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_101",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B21",
+        "row_20m": 563,
+        "col_20m": 357,
+        "utm_x": 420390.0,
+        "utm_y": 9779830.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.284154,
+          -1.991783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_102",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B21",
+        "row_20m": 467,
+        "col_20m": 251,
+        "utm_x": 418270.0,
+        "utm_y": 9781750.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2651,
+          -1.974405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_103",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B21",
+        "row_20m": 465,
+        "col_20m": 237,
+        "utm_x": 417990.0,
+        "utm_y": 9781790.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.262583,
+          -1.974042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_104",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B22",
+        "row_20m": 636,
+        "col_20m": 510,
+        "utm_x": 423450.0,
+        "utm_y": 9778370.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.311662,
+          -2.005002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_105",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B22",
+        "row_20m": 486,
+        "col_20m": 556,
+        "utm_x": 424370.0,
+        "utm_y": 9781370.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.319946,
+          -1.977866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_106",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B22",
+        "row_20m": 538,
+        "col_20m": 523,
+        "utm_x": 423710.0,
+        "utm_y": 9780330.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.314008,
+          -1.987272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_107",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B22",
+        "row_20m": 632,
+        "col_20m": 516,
+        "utm_x": 423570.0,
+        "utm_y": 9778450.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.312742,
+          -2.004279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_108",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B22",
+        "row_20m": 588,
+        "col_20m": 514,
+        "utm_x": 423530.0,
+        "utm_y": 9779330.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.312385,
+          -1.996318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_109",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B22",
+        "row_20m": 494,
+        "col_20m": 473,
+        "utm_x": 422710.0,
+        "utm_y": 9781210.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.30502,
+          -1.979307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_110",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B22",
+        "row_20m": 594,
+        "col_20m": 557,
+        "utm_x": 424390.0,
+        "utm_y": 9779210.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.320118,
+          -1.997407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_111",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B22",
+        "row_20m": 618,
+        "col_20m": 644,
+        "utm_x": 426130.0,
+        "utm_y": 9778730.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.335761,
+          -2.001756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_112",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B22",
+        "row_20m": 600,
+        "col_20m": 613,
+        "utm_x": 425510.0,
+        "utm_y": 9779090.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.330188,
+          -1.998497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_113",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B23",
+        "row_20m": 637,
+        "col_20m": 788,
+        "utm_x": 429010.0,
+        "utm_y": 9778350.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.361656,
+          -2.005204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_114",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B23",
+        "row_20m": 623,
+        "col_20m": 751,
+        "utm_x": 428270.0,
+        "utm_y": 9778630.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.355003,
+          -2.002668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_115",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B23",
+        "row_20m": 543,
+        "col_20m": 818,
+        "utm_x": 429610.0,
+        "utm_y": 9780230.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.367057,
+          -1.988198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_116",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B23",
+        "row_20m": 621,
+        "col_20m": 759,
+        "utm_x": 428430.0,
+        "utm_y": 9778670.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.356442,
+          -2.002307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_117",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B23",
+        "row_20m": 646,
+        "col_20m": 793,
+        "utm_x": 429110.0,
+        "utm_y": 9778170.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.362554,
+          -2.006832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_118",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B23",
+        "row_20m": 527,
+        "col_20m": 703,
+        "utm_x": 427310.0,
+        "utm_y": 9780550.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.346378,
+          -1.985295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_119",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B23",
+        "row_20m": 471,
+        "col_20m": 766,
+        "utm_x": 428570.0,
+        "utm_y": 9781670.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.357711,
+          -1.975167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_120",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B23",
+        "row_20m": 471,
+        "col_20m": 778,
+        "utm_x": 428810.0,
+        "utm_y": 9781670.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.359869,
+          -1.975168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_121",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B23",
+        "row_20m": 552,
+        "col_20m": 765,
+        "utm_x": 428550.0,
+        "utm_y": 9780050.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.357526,
+          -1.989823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_122",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_bare_cleared",
+        "spatial_block": "B23",
+        "row_20m": 470,
+        "col_20m": 752,
+        "utm_x": 428290.0,
+        "utm_y": 9781690.0,
+        "evidence": "Pre-existing bare/cleared land visible in July 2026 pre-fire composite",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.355194,
+          -1.974985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_123",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B30",
+        "row_20m": 769,
+        "col_20m": 42,
+        "utm_x": 414090.0,
+        "utm_y": 9775710.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.227491,
+          -2.029028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_124",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B30",
+        "row_20m": 757,
+        "col_20m": 42,
+        "utm_x": 414090.0,
+        "utm_y": 9775950.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.227492,
+          -2.026857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_125",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B30",
+        "row_20m": 807,
+        "col_20m": 60,
+        "utm_x": 414450.0,
+        "utm_y": 9774950.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.230725,
+          -2.035905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_126",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B30",
+        "row_20m": 705,
+        "col_20m": 17,
+        "utm_x": 413590.0,
+        "utm_y": 9776990.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.223001,
+          -2.017446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_127",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B30",
+        "row_20m": 806,
+        "col_20m": 31,
+        "utm_x": 413870.0,
+        "utm_y": 9774970.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.22551,
+          -2.035721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_128",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B30",
+        "row_20m": 720,
+        "col_20m": 183,
+        "utm_x": 416910.0,
+        "utm_y": 9776690.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.252851,
+          -2.020174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_129",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B30",
+        "row_20m": 832,
+        "col_20m": 182,
+        "utm_x": 416890.0,
+        "utm_y": 9774450.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.252662,
+          -2.040438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_130",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B30",
+        "row_20m": 825,
+        "col_20m": 118,
+        "utm_x": 415610.0,
+        "utm_y": 9774590.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.241153,
+          -2.039166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_131",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B30",
+        "row_20m": 682,
+        "col_20m": 87,
+        "utm_x": 414990.0,
+        "utm_y": 9777450.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.235591,
+          -2.013291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_132",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B31",
+        "row_20m": 750,
+        "col_20m": 383,
+        "utm_x": 420910.0,
+        "utm_y": 9776090.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.288815,
+          -2.025619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_133",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B31",
+        "row_20m": 738,
+        "col_20m": 355,
+        "utm_x": 420350.0,
+        "utm_y": 9776330.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.283781,
+          -2.023445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_134",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B31",
+        "row_20m": 742,
+        "col_20m": 308,
+        "utm_x": 419410.0,
+        "utm_y": 9776250.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.275328,
+          -2.024165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_135",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B31",
+        "row_20m": 724,
+        "col_20m": 426,
+        "utm_x": 421770.0,
+        "utm_y": 9776610.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.29655,
+          -2.020918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_136",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B31",
+        "row_20m": 791,
+        "col_20m": 331,
+        "utm_x": 419870.0,
+        "utm_y": 9775270.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.27946,
+          -2.033033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_137",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B31",
+        "row_20m": 834,
+        "col_20m": 266,
+        "utm_x": 418570.0,
+        "utm_y": 9774410.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.267768,
+          -2.040807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_138",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B31",
+        "row_20m": 819,
+        "col_20m": 329,
+        "utm_x": 419830.0,
+        "utm_y": 9774710.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.279099,
+          -2.038098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_139",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B31",
+        "row_20m": 864,
+        "col_20m": 308,
+        "utm_x": 419410.0,
+        "utm_y": 9773810.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.275318,
+          -2.046239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_140",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B31",
+        "row_20m": 723,
+        "col_20m": 247,
+        "utm_x": 418190.0,
+        "utm_y": 9776630.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.26436,
+          -2.020722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_141",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B32",
+        "row_20m": 842,
+        "col_20m": 471,
+        "utm_x": 422670.0,
+        "utm_y": 9774250.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.304633,
+          -2.042271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_142",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B32",
+        "row_20m": 838,
+        "col_20m": 632,
+        "utm_x": 425890.0,
+        "utm_y": 9774330.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.333587,
+          -2.04156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_143",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B32",
+        "row_20m": 867,
+        "col_20m": 471,
+        "utm_x": 422670.0,
+        "utm_y": 9773750.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.304631,
+          -2.046794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_144",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B32",
+        "row_20m": 747,
+        "col_20m": 490,
+        "utm_x": 423050.0,
+        "utm_y": 9776150.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.308057,
+          -2.025084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_145",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B32",
+        "row_20m": 850,
+        "col_20m": 569,
+        "utm_x": 424630.0,
+        "utm_y": 9774090.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.322256,
+          -2.043726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_146",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B32",
+        "row_20m": 758,
+        "col_20m": 596,
+        "utm_x": 425170.0,
+        "utm_y": 9775930.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.327119,
+          -2.027082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_147",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B32",
+        "row_20m": 802,
+        "col_20m": 499,
+        "utm_x": 423230.0,
+        "utm_y": 9775050.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.309672,
+          -2.035036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_148",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B32",
+        "row_20m": 694,
+        "col_20m": 483,
+        "utm_x": 422910.0,
+        "utm_y": 9777210.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.306803,
+          -2.015494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_149",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B32",
+        "row_20m": 720,
+        "col_20m": 597,
+        "utm_x": 425190.0,
+        "utm_y": 9776690.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.327302,
+          -2.020207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_150",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B33",
+        "row_20m": 723,
+        "col_20m": 706,
+        "utm_x": 427370.0,
+        "utm_y": 9776630.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.346903,
+          -2.020758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_151",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B33",
+        "row_20m": 707,
+        "col_20m": 697,
+        "utm_x": 427190.0,
+        "utm_y": 9776950.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.345286,
+          -2.017862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_152",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B33",
+        "row_20m": 816,
+        "col_20m": 866,
+        "utm_x": 430570.0,
+        "utm_y": 9774770.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37567,
+          -2.037596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_153",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B33",
+        "row_20m": 694,
+        "col_20m": 684,
+        "utm_x": 426930.0,
+        "utm_y": 9777210.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.342949,
+          -2.015509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_154",
+        "label": 1,
+        "class_name": "Burned",
+        "landcover_type": "burned_peatland",
+        "spatial_block": "B33",
+        "row_20m": 839,
+        "col_20m": 702,
+        "utm_x": 427290.0,
+        "utm_y": 9774310.0,
+        "evidence": "Dense vegetation pre-fire (green in SWIR), dark maroon/charred post-fire with strong SWIR2 increase",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.346176,
+          -2.041746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_155",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B33",
+        "row_20m": 847,
+        "col_20m": 845,
+        "utm_x": 430150.0,
+        "utm_y": 9774150.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.371892,
+          -2.043204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_156",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B33",
+        "row_20m": 692,
+        "col_20m": 806,
+        "utm_x": 429370.0,
+        "utm_y": 9777250.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.364889,
+          -2.015156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_157",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B33",
+        "row_20m": 792,
+        "col_20m": 768,
+        "utm_x": 428610.0,
+        "utm_y": 9775250.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.358048,
+          -2.033247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "REF_158",
+        "label": 0,
+        "class_name": "Unburned",
+        "landcover_type": "unburned_forest",
+        "spatial_block": "B33",
+        "row_20m": 737,
+        "col_20m": 764,
+        "utm_x": 428530.0,
+        "utm_y": 9776350.0,
+        "evidence": "Persistent green vegetation in both pre-fire and post-fire SWIR composites",
+        "confidence": "High"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.357333,
+          -2.023295
+        ]
+      }
+    }
+  ]
+}

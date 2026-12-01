@@ -1,94 +1,94 @@
-# Deteksi dan Analisis Area Terbakar Karhutla Kalimantan 2026 (Sentinel-2 L2A)
+# Pemetaan Area Terbakar Karhutla Ketapang 2026 (Sentinel-2 L2A)
 
----
+Repositori tugas besar Pengolahan Citra Digital (Program Studi Informatika, Institut Teknologi Kalimantan, Semester Gasal 2026/2027).
 
-## Rumusan Masalah Terukur
-> **Berapa hektare area terbakar yang teridentifikasi di Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat antara Juli dan Oktober 2026, serta berapa jumlah bercak terbakar terpisah (*spatially disconnected burned patches*) yang terbentuk?**
+Proyek ini membangun pipeline pengolahan citra satelit Sentinel-2 Level-2A untuk menjawab pertanyaan:
 
----
+> Berapa hektare area terbakar yang teridentifikasi di Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat antara Juli dan Oktober 2026, serta berapa jumlah bercak terbakar terpisah yang terbentuk?
 
-## Ringkasan Temuan Kuantitatif Utama
-- **Area Studi (AOI):** Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat (`[110.22, -2.05, 110.38, -1.89]`, `17,80 km × 17,69 km`, **`31.493,11 ha`**, `aoi/study_area.geojson`).
-- **Citra Sentinel-2 L2A (`T49MDT`, `EPSG:32749`):** Pra-kebakaran `2026-07-09` (Sentinel-2B, awan AOI `0,00%`) dan Pasca-kebakaran `2026-10-02` (Sentinel-2C, awan AOI `0,82%`), diselaraskan ke grid `20 m` (`886 × 891` px, `0,04 ha/px`), kalibrasi BOA `DN / 10000` (`earthsearch:boa_offset_applied = True`), dan normalisasi antarwaktu PIF (`dNBR_offset = 0,0874`).
-- **Metode Utama — Ambang Otsu Global (`dNBR_norm > 0,2195`, Morfologi 3×3, Bercak >= 1,0 ha):**
-  - **`10.647,56 ha`** (`33,81%` AOI) pada **`114` bercak terpisah** (rerata `93,40 ha`, median `2,42 ha`, terbesar `7.841,56 ha`, terkecil `1,00 ha`).
-  - Evaluasi 158 titik referensi: `Accuracy = 0,8228`, `Precision = 0,8730`, `Recall = 0,7333`, `F1 = 0,7971`, `IoU = 0,6627`.
-- **Metode Pembanding — Ambang Adaptif Lokal Gaussian (`sigma=25, C=0,05`):**
-  - **`5.340,80 ha`** (`16,96%` AOI) pada **`242` bercak terpisah** (terbesar `802,52 ha`).
-  - Evaluasi 158 titik referensi: `Accuracy = 0,8354`, `Precision = 1,0000`, `Recall = 0,6533`, `F1 = 0,7903`, `IoU = 0,6533`.
-- **Bonus ML Opsional — Random Forest (`300` pohon, `14` fitur, Validasi Blok Spasial 4×4):**
-  - **`5.850,28 ha`** (`18,58%` AOI) pada **`203` bercak terpisah**.
-  - Evaluasi 44 sampel blok uji spasial terpisah (`B00, B01, B11, B31, B32`): **Random Forest** (`IoU = 0,9500`, `F1 = 0,9744`, `Acc = 0,9773`) vs **Otsu** (`IoU = 0,5909`, `F1 = 0,7429`) vs **Adaptif** (`IoU = 0,5500`, `F1 = 0,7097`).
+## Data dan Wilayah Studi
 
----
+- **AOI:** Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat (`110,22°–110,38° BT`, `2,05°–1,89° LS`; `17,80 × 17,69 km`; `31.493,11 ha`). Batas poligon tersedia di `aoi/study_area.geojson`.
+- **Citra Utama:** Pasangan Sentinel-2 L2A tile `T49MDT` (`EPSG:32749`), dipotong sesuai AOI dan diselaraskan ke grid `20 m` (`886 × 891` piksel, `0,04 ha/piksel`).
+  - Pra-kebakaran: `2026-07-09` (Sentinel-2B, awan AOI `0,00%`)
+  - Pasca-kebakaran: `2026-10-02` (Sentinel-2C, awan AOI `0,82%`)
+  - Detail lengkap ID produk, waktu UTC, dan kanal ada di `metadata/scene_inventory.csv` dan `DATA_SOURCES.md`.
+- **Data Referensi:** `data/reference/reference_samples.csv` berisi 158 titik hasil interpretasi visual (75 terbakar, 83 tidak terbakar) yang dibagi ke 16 blok spasial 4×4 (`B00`–`B33`).
 
-## Dua Algoritma Inti Ditulis Mandiri (*From Scratch*)
-1. **Otsu Thresholding (`src/segmentation.py` — `otsu_threshold_scratch`):** Memaksimalkan varians antar-kelas $\sigma_B^2(t)$ dari histogram; terverifikasi identik terhadap `skimage.filters.threshold_otsu` (`0,2195` vs `0,2195`, selisih `0,000000`).
-2. **GLCM & 5 Fitur Tekstur Haralick (`src/feature_extraction.py` — `glcm_scratch`, `glcm_props_scratch`):** Matriks ko-okurensi simetris ternormalisasi serta `contrast, dissimilarity, homogeneity, energy, correlation`; terverifikasi terhadap `skimage.feature.graycomatrix`/`graycoprops` (selisih maksimum `5,55e-13`).
+## Ringkasan Hasil
 
----
+Seluruh kanal dikalibrasi ke reflektans permukaan (`DN / 10000`), dibersihkan dari awan dan air menggunakan `SCL`, lalu dinormalisasi antarwaktu dengan 37.779 piksel pseudo-invarian (`dNBR_offset = 0,0874`). Setelah segmentasi, masker dibersihkan dengan morfologi *opening–closing* 3×3 dan disaring untuk bercak minimal 1,0 ha (25 piksel).
 
-## Struktur Repositori
+| Metode | Luas Terbakar (ha) | % AOI | Jumlah Bercak (>= 1 ha) | F1 (158 sampel) | IoU (158 sampel) | F1 (44 uji spasial) | IoU (44 uji spasial) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ambang Otsu Global (`dNBR_norm > 0,2195`) | 10.647,56 | 33,81% | 114 | 0,7971 | 0,6627 | 0,7429 | 0,5909 |
+| Ambang Adaptif Lokal (`sigma=25, C=0,05`) | 5.340,80 | 16,96% | 242 | 0,7903 | 0,6533 | 0,7097 | 0,5500 |
+| Random Forest (14 fitur, 300 pohon) | 5.850,28 | 18,58% | 203 | — | — | 0,9744 | 0,9500 |
+
+Dua algoritma inti ditulis dari definisinya dan diverifikasi terhadap `scikit-image`:
+- `otsu_threshold_scratch` di `src/segmentation.py` — ambang identik (`0,2195` vs `0,2195`, selisih `0,000000`).
+- `glcm_scratch` dan `glcm_props_scratch` di `src/feature_extraction.py` — 5 fitur Haralick (`contrast`, `dissimilarity`, `homogeneity`, `energy`, `correlation`), selisih maksimum `5,55e-13`.
+
+## Struktur Folder
 
 ```text
 Forest_Land_Fire_PCD/
-├── .gitignore
-├── README.md
+├── aoi/
+│   └── study_area.geojson
+├── data/
+│   ├── raw/                  # 14 file GeoTIFF Sentinel-2 L2A (pre & post, ~41 MB)
+│   └── reference/            # 158 titik sampel referensi (CSV & GeoJSON)
+├── metadata/
+│   └── scene_inventory.csv
+├── src/
+│   ├── acquisition.py        # Akuisisi citra & inventaris scene
+│   ├── exploration.py        # Statistik kanal, histogram, SCL
+│   ├── preprocessing.py      # Resampling 20 m, kalibrasi BOA, masking SCL, PIF
+│   ├── segmentation.py       # NBR/dNBR, Otsu mandiri, adaptif lokal, morfologi, CCL
+│   ├── feature_extraction.py # Fitur bentuk, spektral, dan GLCM mandiri
+│   ├── representation.py     # Kontur, kode rantai Freeman, peta hasil
+│   └── evaluation.py         # Metrik evaluasi, error analysis, Random Forest
+├── notebooks/
+│   └── Forest_Land_Fire_PCD_2026.ipynb
+├── Documents/                # Proposal dan Laporan Teknis (.docx & .pdf)
 ├── DATA_SOURCES.md
 ├── requirements.txt
-├── aoi/
-│   └── study_area.geojson                    # Poligon AOI Kecamatan Matan Hilir Selatan
-├── metadata/
-│   └── scene_inventory.csv                   # Inventaris resmi scene Sentinel-2 L2A
-├── data/
-│   ├── raw/                                  # 14 GeoTIFF Sentinel-2 L2A asli (~40,95 MB)
-│   │   ├── pre_20260709/
-│   │   └── post_20261002/
-│   └── reference/
-│       └── reference_samples.csv             # 158 titik referensi blok spasial 4x4
-├── src/
-│   ├── __init__.py
-│   ├── acquisition.py                        # Tahap 1: Akuisisi & auto-download COG Colab
-│   ├── exploration.py                        # Tahap 2: Eksplorasi statistik, SCL, grafik
-│   ├── preprocessing.py                      # Tahap 3: Harmonisasi 20 m, kalibrasi, masking SCL
-│   ├── segmentation.py                       # Tahap 4: NBR/dNBR, Otsu mandiri, Adaptif, Morfologi, CCL
-│   ├── feature_extraction.py                 # Tahap 5: Fitur bentuk, spektral, GLCM mandiri
-│   ├── representation.py                     # Tahap 6: Kontur, Kode Rantai Freeman, peta kartografis
-│   └── evaluation.py                         # Tahap 7 & 8: Evaluasi 158 sampel, kasus gagal, Bonus RF
-└── notebooks/
-    └── Forest_Land_Fire_PCD_2026.ipynb       # Notebook utama 10 bagian (00–09), Colab-ready
+└── README.md
 ```
-
----
 
 ## Cara Menjalankan
 
-### Opsi 1 — Google Colab via GitHub (Disarankan)
-1. Buka Google Colab, buat sel baru di bagian paling atas lalu klon repositori ini:
+### Google Colab (Google Drive — Disarankan untuk Tim & Penilai)
+- Folder Google Drive bersama: https://drive.google.com/drive/folders/1MJCLVGEbBjA_plWJHp3Ru7YLqmhJzv2L?usp=drive_link
+- Buka `notebooks/Forest_Land_Fire_PCD_2026.ipynb` di Google Colab lalu jalankan **Runtime -> Run all**.
+- Jika folder sudah ada di `MyDrive/Forest_Land_Fire_PCD` (atau sudah ditambahkan via *Add shortcut to Drive*), notebook otomatis membacanya dari Google Drive; jika belum, notebook otomatis mengunduh folder Drive bersama tersebut via `gdown`.
+
+### Google Colab (GitHub)
+1. Clone repositori ini di sel pertama Colab:
    ```bash
    !git clone https://github.com/Daburbf/Forest_Land_Fire.git Forest_Land_Fire_PCD
    %cd Forest_Land_Fire_PCD
    ```
-   Atau langsung buka `notebooks/Forest_Land_Fire_PCD_2026.ipynb` dari tab **GitHub** di Google Colab.
-2. Klik **Runtime → Run all**. Pustaka geospasial terpasang otomatis dan seluruh hasil (`results/`, `data/processed/`, `outputs/`) akan dihasilkan ulang secara otomatis.
+2. Buka `notebooks/Forest_Land_Fire_PCD_2026.ipynb` lalu jalankan **Runtime -> Run all**.
 
-### Opsi 2 — Google Colab via Google Drive
-1. Upload folder `Forest_Land_Fire_PCD/` ke `MyDrive/Forest_Land_Fire_PCD/`.
-2. Buka `notebooks/Forest_Land_Fire_PCD_2026.ipynb` dengan Google Colab.
-3. Pada Bagian `00`, ubah `USE_GDRIVE = True` dan sesuaikan `GDRIVE_PROJECT_DIR` jika perlu.
-4. Klik **Runtime → Run all**.
-
-### Opsi 3 — Lingkungan Python Lokal
+### Lokal
 ```bash
 pip install -r requirements.txt
 jupyter notebook notebooks/Forest_Land_Fire_PCD_2026.ipynb
 ```
 
-### Reprodusibilitas
-- **Random Seed:** `SEED = 42`
-- **Versi Pustaka Teruji:** Python `3.10.11`, `numpy==2.2.6`, `pandas==2.3.3`, `rasterio==1.4.4`, `geopandas==1.1.4`, `scikit-image==0.25.2`, `scikit-learn==1.7.2`, `scipy==1.15.3`, `opencv-python==5.0.0`, `matplotlib==3.10.9`.
+### Lingkungan & Reprodusibilitas
+- Random seed: `SEED = 42`
+- Versi pustaka yang diuji: Python `3.10.11`, `numpy==2.2.6`, `pandas==2.3.3`, `rasterio==1.4.4`, `geopandas==1.1.4`, `scikit-image==0.25.2`, `scikit-learn==1.7.2`, `scipy==1.15.3`, `opencv-python==5.0.0`, `matplotlib==3.10.9`.
 
----
+## Tim Penyusun
 
-## Atribusi Citra
-- **Atribusi Wajib:** `Contains modified Copernicus Sentinel data 2026`
+- Daniel Juan Haris Hutajulu (11241024)
+- Bhisma Aprian Prayogi (11241018)
+- Nabil Arif Ikhwanul Hakim (11241066)
+
+Dosen Pengampu: Rizky Amelia, S.Si., M.Han.
+
+## Atribusi
+
+Contains modified Copernicus Sentinel data 2026.

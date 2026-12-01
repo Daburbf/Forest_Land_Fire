@@ -1,36 +1,28 @@
-# Sumber Data dan Dokumentasi Citra Satelit (`DATA_SOURCES.md`)
+# Data Sources and Scene Documentation
 
-## 1. Area of Interest (AOI)
-- **Lokasi:** Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat, Indonesia
-- **Bounding Box (WGS84 / EPSG:4326):** `[110.22, -2.05, 110.38, -1.89]`
-- **Bounding Box (UTM Zone 49S / EPSG:32749):** `(413240.0, 9773380.0, 431060.0, 9791100.0)`
-- **Dimensi & Luas:** `17,80 km × 17,69 km` (`31.493,11 ha`)
-- **Berkas Geometri:** `aoi/study_area.geojson`
+## 1. Study Area (AOI)
+- **Subdistrict:** Kecamatan Matan Hilir Selatan, Kabupaten Ketapang, Kalimantan Barat, Indonesia
+- **WGS84 Bounding Box:** `[110.22, -2.05, 110.38, -1.89]` (17.80 km x 17.69 km; 31,493.1 ha)
+- **Boundary File:** `aoi/study_area.geojson`
 
-## 2. Pasangan Citra Sentinel-2 Level-2A
-Seluruh citra diambil dari arsip terbuka **Copernicus Sentinel-2 L2A** melalui **AWS Earth Search Cloud-Optimized GeoTIFF (COG)** yang sepadan dengan produk resmi Copernicus Data Space Ecosystem (CDSE).
+## 2. Satellite Imagery
+- **Collection:** Copernicus Sentinel-2 Level-2A (Surface Reflectance, Processing Baseline 05.12 / 05.13)
+- **Primary Catalog:** Copernicus Data Space Ecosystem (CDSE) — https://browser.dataspace.copernicus.eu/
+- **COGs Downloaded From:** Earth Search AWS STAC (`sentinel-2-l2a`) matching exact Copernicus `.SAFE` products verified against CDSE OData API.
+- **Required Attribution:** `Contains modified Copernicus Sentinel data 2026`
 
-| Peran | Misi | Product ID (`.SAFE`) | Tanggal Akuisisi (UTC) | Baseline | Awan Scene | Awan AOI | Ukuran Potongan AOI |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Pre-fire** | Sentinel-2B | `S2B_MSIL2A_20260709T024529_N0512_R132_T49MDT_20260709T062503.SAFE` | `2026-07-09 02:45:29` | `05.12` | `1,45%` | `0,00%` | `20,48 MB` |
-| **Post-fire** | Sentinel-2C | `S2C_MSIL2A_20261002T024531_N0513_R132_T49MDT_20261002T060809.SAFE` | `2026-10-02 02:45:31` | `05.13` | `35,68%` | `0,82%` | `20,47 MB` |
+| Role | Mission | Product ID | Acquisition UTC | Scene Cloud (%) | AOI Cloud (%) | CRS | Original Size (MB) | Downloaded AOI Size (MB) |
+|---|---|---|---|---|---|---|---|---|
+| Pre-fire | Sentinel-2B | `S2B_MSIL2A_20260709T024529_N0512_R132_T49MDT_20260709T062503.SAFE` | `2026-07-09 02:45:29` | 1.50 | 0.00 | EPSG:32749 | 1131.93 | 20.79 |
+| Post-fire | Sentinel-2C | `S2C_MSIL2A_20261002T024531_N0513_R132_T49MDT_20261002T060809.SAFE` | `2026-10-02 02:45:31` | 35.72 | 0.82 | EPSG:32749 | 1114.31 | 20.16 |
 
-- **Referensi Katalog STAC:**
-  - Pre-fire: `https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_49MDT_20260709_0_L2A`
-  - Post-fire: `https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_49MDT_20261002_0_L2A`
-- **Kanal yang Digunakan (7 kanal per tanggal, total 14 GeoTIFF):**
-  - Resolusi `10 m`: `B02` (Blue), `B03` (Green), `B04` (Red), `B08` (NIR)
-  - Resolusi `20 m`: `B11` (SWIR1), `B12` (SWIR2), `SCL` (Scene Classification Layer)
-- **Sistem Proyeksi:** `EPSG:32749` (WGS 84 / UTM zone 49S), grid analisis seragam `20 m` (`0,04 ha/piksel`).
+## 3. Radiometric Calibration & Grid Alignment
+- **Radiometric Scale/Offset:** Sentinel-2 L2A PB >= 04.00 applies a `+1000` DN offset (`reflectance = (DN - 1000) / 10000`, clipped to `[0, 1]`).
+- **Analysis Grid:** All spectral bands are harmonized to the native 20 m SWIR grid (`886 x 891` pixels, `0.04 ha/pixel`) using average resampling for 10 m bands (`B02, B03, B04, B08`) and nearest-neighbor resampling for categorical `SCL`.
 
-## 3. Catatan Kalibrasi Radiometrik
-- Arsip COG Earth Search menerapkan flag `earthsearch:boa_offset_applied = True` (offset `+1000` Processing Baseline >= 04.00 sudah dikurangkan saat pembuatan COG).
-- Konversi reflektans permukaan (*Bottom-of-Atmosphere*) dilakukan dengan $\rho = \text{clip}(\text{DN} / 10000,\ 0,\ 1)$.
-
-## 4. Data Referensi Validasi
-- **Berkas:** `data/reference/reference_samples.csv`
-- **Isi:** `158` titik sampel referensi berlabel (*burned* / *unburned*) terdistribusi dalam blok spasial `4×4` untuk evaluasi kuantitatif Tahap 7 & validasi silang blok spasial Tahap 8.
-
-## 5. Atribusi & Lisensi Data
-- **Atribusi Wajib:** `Contains modified Copernicus Sentinel data 2026`
-- Data Sentinel-2 tersedia bebas dan terbuka berdasarkan *Copernicus Sentinel Data Legal Notice*.
+## 4. Reference Dataset & Incident Sources
+- **Reference Samples:** `data/reference/reference_samples.csv` and `reference_samples.geojson` (158 visually interpreted points across 16 spatial blocks: 75 Burned, 83 Unburned).
+- **Hotspot & Incident Background:**
+  - Databoks (2026) *SiPongi KLHK: 24.466 Titik Panas Terdeteksi dalam 24 Jam pada 30 Agustus 2026*.
+  - NU Online / WALHI (2026) *34.262 Titik Panas di Kalimantan Januari–Juli 2026, 17.236 di Kalimantan Barat*.
+  - Pemerintah Kabupaten Ketapang & Media Lokal (2026) *Laporan Status Tanggap Darurat Karhutla Kabupaten Ketapang (Kec. Matan Hilir Selatan & Kendawangan)*.

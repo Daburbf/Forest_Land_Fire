@@ -1,0 +1,4 @@
+Method,Burned_Area_ha,AOI_Percent,Num_Patches
+Otsu (Primary),6851.04,21.75,155
+Adaptive Local,4178.64,13.27,258
+Random Forest (Bonus),6727.24,21.36,207

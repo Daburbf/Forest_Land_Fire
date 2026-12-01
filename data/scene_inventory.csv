@@ -1,0 +1,3 @@
+role,mission,product_id,cdse_uuid,acq_date,acq_time_utc,processing_level,scene_cloud_pct,aoi_cloud_pct,bands,pixel_resolution_m,crs,orig_size_mb,downloaded_size_mb
+pre-fire,Sentinel-2B,S2B_MSIL2A_20260709T024529_N0512_R132_T49MDT_20260709T062503.SAFE,ff480538-728f-425a-9b68-0bb7b66b91e0,2026-07-09,02:45:29.024,L2A,1.45,0.0,"B02,B03,B04,B08 (10m); B11,B12,SCL (20m)",10m / 20m (20m analysis grid),EPSG:32749,1131.93,20.48
+post-fire,Sentinel-2C,S2C_MSIL2A_20261002T024531_N0513_R132_T49MDT_20261002T060809.SAFE,8e8f0c10-fa24-4b01-acce-94005c69e7c3,2026-10-02,02:45:31.025,L2A,35.68,0.82,"B02,B03,B04,B08 (10m); B11,B12,SCL (20m)",10m / 20m (20m analysis grid),EPSG:32749,1114.31,20.47

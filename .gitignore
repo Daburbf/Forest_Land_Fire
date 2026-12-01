@@ -1,26 +1,7 @@
-# Python bytecode & cache
 __pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Jupyter & Colab checkpoints
+*.pyc
 .ipynb_checkpoints/
-
-# Generated outputs & intermediate rasters (reproducible by running the notebook)
-data/processed/
-outputs/
-results/
-
-# OS & editor files
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
-*.log
-.env
+*.zip
+Documents/
