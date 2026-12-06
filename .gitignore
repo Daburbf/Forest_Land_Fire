@@ -5,3 +5,11 @@ __pycache__/
 Thumbs.db
 *.zip
 Documents/
+
+# Heavy auto-downloaded / auto-generated raster & raw archive files
+PCD_KARHUTLA_2026/data/reference/IDN_ADM*_geoBoundaries.geojson
+PCD_KARHUTLA_2026/data/raw/copernicus/
+PCD_KARHUTLA_2026/data/raw/nasa_firms/NASA_FIRMS_West_Kalimantan_*.csv
+PCD_KARHUTLA_2026/data/raw/nasa_firms/NASA_FIRMS_Ketapang_*.csv
+PCD_KARHUTLA_2026/data/processed/
+PCD_KARHUTLA_2026/results/rasters/
