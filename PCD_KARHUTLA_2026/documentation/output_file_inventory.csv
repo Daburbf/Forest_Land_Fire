@@ -74,7 +74,7 @@ data\reference\IDN_ADM1_geoBoundaries.geojson,15316231,14957.26
 data\reference\IDN_ADM2_geoBoundaries.geojson,158883974,155160.13
 data\reference\reference_samples.csv,31902,31.15
 data\reference\reference_samples_template.csv,10618,10.37
-documentation\output_file_inventory.csv,11035,10.78
+documentation\output_file_inventory.csv,11453,11.18
 documentation\parameter_configuration.json,1492,1.46
 README.md,1905,1.86
 results\figures\A2_Grafik_Hotspot_dan_FRP_Bulanan_2026.png,161477,157.69
@@ -164,7 +164,6 @@ results\tables\Sentinel2_Rejected_Candidates_2026.csv,4679,4.57
 results\tables\Sentinel2_Scene_Metadata_2026.csv,2156,2.11
 results\tables\Spectral_Indices_Monthly_Stats_2026.csv,916,0.89
 results\tables\Validation_Results_2026.csv,222,0.22
-results\vectors\[V1] Brief Tugas Besar PCD Gasal 2627.pdf,166489,162.59
 results\vectors\Burned_Area_Polygons_2026.geojson,760860,743.03
 results\vectors\Burned_Area_Polygons_2026.gpkg,409600,400.0
 results\vectors\Final_AOI_Ketapang_2026.geojson,2184,2.13
