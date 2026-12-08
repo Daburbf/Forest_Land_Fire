@@ -1,5 +1,6 @@
-pair_key,Total_Bercak_MMU625ha,Bercak_Irisan_Langsung_HS,Bercak_Didukung_HS_500m,Bercak_Didukung_HighConf_500m,Persen_Bercak_Tervalidasi_FIRMS,Hotspot_AOI_Periode,Hotspot_Dalam_500m_Bercak,Persen_Hotspot_Cocok_Bercak
-2026-08,13,3,4,0,30.77,517,59,11.41
-2026-09,5,4,5,2,100.0,1456,292,20.05
-2026-10,55,37,49,29,89.09,13322,12116,90.95
-2026-07_to_10,34,24,30,14,88.24,15299,14533,94.99
+month_key,Total_Bercak_S2,Bercak_Irisan_Langsung_HS,Bercak_Didukung_HS_500m,Bercak_Didukung_HighConf_500m,Bercak_Tanpa_Dukungan_HS,Hotspot_AOI_Periode,Hotspot_Cocok_Bercak_500m,Persen_Hotspot_Cocok
+2026-07,8,0,0,0,8,4,0,0.0
+2026-07_to_10,34,24,30,14,4,15299,14533,94.99
+2026-08,13,3,4,0,9,517,59,11.41
+2026-09,5,4,5,2,0,1456,292,20.05
+2026-10,55,37,49,29,6,13322,12116,90.95

@@ -1,5 +1,6 @@
-Periode,pair_key,Mentah_Otsu_ha,Setelah_Opening_ha,Setelah_Closing_ha,Perubahan_Netto_Pct
-Juli -> Agustus 2026,2026-08,683.16,653.48,663.92,-2.82
-Agustus -> September 2026,2026-09,1193.48,1186.32,1188.52,-0.42
-September -> Oktober 2026,2026-10,9638.84,9542.24,9593.2,-0.47
+Periode,post_key,Mentah_Otsu_ha,Setelah_Opening_ha,Setelah_Closing_ha,Perubahan_Netto_Pct
+Juni -> Juli 2026,2026-07,288.68,222.64,225.08,-22.03
 Utama: Juli -> Oktober 2026 (Pra-Pasca),2026-07_to_10,15873.48,15766.64,15858.16,-0.1
+Juli -> Agustus 2026,2026-08,683.16,653.48,663.92,-2.82
+Agustus -> September 2026,2026-09,1193.52,1186.36,1188.56,-0.42
+September -> Oktober 2026,2026-10,9638.84,9542.24,9593.2,-0.47

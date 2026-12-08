@@ -1,5 +1,5 @@
-Periode,pair_key,Jumlah_Bercak_MMU625ha,Luas_Terbakar_MMU625ha_ha,Luas_Unfiltered_ha,Area_Baru_Terbakar_ha,Area_Terdeteksi_Ulang_ha,Luas_Kumulatif_Bulanan_ha,Rata2_Bercak_ha,Bercak_Terbesar_ha,Persen_AOI_Kumulatif
-Juli -> Agustus 2026,2026-08,13,591.68,663.92,591.68,0.0,591.68,45.51,179.6,1.56
-Agustus -> September 2026,2026-09,5,1129.68,1188.52,1129.68,0.0,1721.36,225.94,1067.88,4.54
-September -> Oktober 2026,2026-10,55,9233.04,9593.2,9223.84,9.2,10945.2,167.87,5398.72,28.89
-Total Langsung: Juli -> Oktober 2026,2026-07_to_10,34,15527.52,15858.16,15527.52,0.0,15527.52,456.69,12900.96,40.98
+Bulan_Periode,month_key,Jumlah_Bercak,Luas_Terbakar_Bulan_ha,Luas_Unfiltered_ha,Area_Baru_Terbakar_ha,Area_Terdeteksi_Ulang_ha,Luas_Kumulatif_Unik_ha,Indikasi_Pemulihan_ha,Rata2_Bercak_ha,Bercak_Terbesar_ha,Bercak_Terkecil_ha,Persen_AOI_Terbakar_Bulan,Persen_AOI_Kumulatif
+Juni -> Juli 2026,2026-07,8,136.0,225.08,136.0,0.0,136.0,0.0,17.0,28.8,6.8,0.36,0.36
+Juli -> Agustus 2026,2026-08,13,591.68,663.92,588.32,3.36,724.32,9.6,45.51,179.6,8.76,1.56,1.91
+Agustus -> September 2026,2026-09,5,1129.72,1188.56,1129.72,0.0,1854.04,47.56,225.94,1067.92,9.08,2.98,4.89
+September -> Oktober 2026,2026-10,55,9233.04,9593.2,9223.72,9.32,11077.76,280.16,167.87,5398.72,6.36,24.37,29.24

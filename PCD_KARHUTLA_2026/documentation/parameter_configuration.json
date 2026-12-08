@@ -1,22 +1,61 @@
 {
-  "project_title": "Analisis Spatiotemporal Area Terbakar Karhutla Kabupaten Ketapang (Kecamatan Kendawangan), Kalimantan Barat (Juli\u2013Oktober 2026)",
+  "project_title": "Analisis Spatiotemporal Area Terbakar Kebakaran Hutan dan Lahan di Kabupaten Ketapang, Kalimantan Barat, Indonesia Menggunakan Citra Copernicus Sentinel-2 dan Data Hotspot NASA FIRMS (Juli-Oktober 2026)",
   "seed": 42,
   "utm_crs": "EPSG:32749",
-  "resolution_m": 20.0,
+  "wgs84_crs": "EPSG:4326",
+  "target_resolution_m": 20.0,
+  "pixel_area_m2": 400.0,
   "pixel_area_ha": 0.04,
-  "aoi_area_ha": 37886.92,
-  "boa_offset_handling": "Auto-verified via STAC earthsearch:boa_offset_applied & empirical DN p5 check (0.0 for pre-corrected COGs, -1000.0 for raw ESA PB>=04.00)",
-  "compositing": "Cloud-free median composite per period using SCL masking + 1-pixel dilation buffer + NDWI water mask",
-  "mmu_1ha_px": 25,
-  "mmu_625ha_px": 157,
-  "selected_features_top6": [
-    "RBR",
-    "dNDVI",
-    "B8A",
-    "NDVI_post",
-    "B12",
-    "B04"
+  "aoi_max_size_km": 20.0,
+  "mmu_hectares": 6.25,
+  "mmu_pixels_20m": 157,
+  "cloud_buffer_px": 1,
+  "viirs_buffer_m": 500.0,
+  "months_study": [
+    {
+      "key": "2026-07",
+      "label_id": "Juli 2026",
+      "slug": "July_2026",
+      "start": "2026-07-01",
+      "end": "2026-07-31"
+    },
+    {
+      "key": "2026-08",
+      "label_id": "Agustus 2026",
+      "slug": "August_2026",
+      "start": "2026-08-01",
+      "end": "2026-08-31"
+    },
+    {
+      "key": "2026-09",
+      "label_id": "September 2026",
+      "slug": "September_2026",
+      "start": "2026-09-01",
+      "end": "2026-09-30"
+    },
+    {
+      "key": "2026-10",
+      "label_id": "Oktober 2026",
+      "slug": "October_2026",
+      "start": "2026-10-01",
+      "end": "2026-10-31"
+    }
   ],
-  "baseline_samples": 200,
-  "cv_strategy": "5-Fold Spatial Block GroupKFold (4x4 grid)"
+  "month_reference": {
+    "key": "2026-06",
+    "label_id": "Juni 2026 (Referensi)",
+    "slug": "June_2026",
+    "start": "2026-06-01",
+    "end": "2026-06-30"
+  },
+  "sentinel2_bands": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B8A",
+    "B11",
+    "B12",
+    "SCL"
+  ]
 }
