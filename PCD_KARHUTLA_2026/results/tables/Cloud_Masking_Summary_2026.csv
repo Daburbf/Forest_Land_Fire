@@ -1,6 +1,5 @@
-Bulan,month_key,Tanggal,Piksel_AOI,Awan_Bayangan_Buffer_Pct,Badan_Air_SCL_Pct,Piksel_Valid_Tersisa_Pct
-Juni 2026 (Referensi),2026-06,2026-06-24,947173,39.93,0.05,60.07
-Juli 2026,2026-07,2026-07-09,947173,8.74,0.1,91.26
-Agustus 2026,2026-08,2026-08-03,947173,42.04,0.09,57.96
-September 2026,2026-09,2026-09-02,947173,45.92,0.07,54.08
-Oktober 2026,2026-10,2026-10-14,947173,25.41,0.11,74.59
+Periode,month_key,Jumlah_Scene_Komposit,Tanggal_Scene,Piksel_AOI,Valid_Terbaik_Scene_Tunggal_Pct,Valid_Komposit_Bebas_Awan_Pct,Peningkatan_Cakupan_Pct
+Juli 2026 (Pra-Kebakaran),2026-07,3,"2026-07-06, 2026-07-09, 2026-07-19",947173,91.16,97.36,6.19
+Agustus 2026,2026-08,3,"2026-08-03, 2026-08-08, 2026-08-18",947173,57.85,91.97,34.12
+September 2026,2026-09,2,"2026-09-02, 2026-09-24",947173,54.02,74.49,20.47
+Oktober 2026 (Pasca-Puncak),2026-10,3,"2026-10-14, 2026-10-22, 2026-11-01",947173,74.47,94.88,20.41

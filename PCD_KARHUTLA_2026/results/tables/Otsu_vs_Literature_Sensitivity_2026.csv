@@ -1,5 +1,5 @@
-Periode,post_key,Ambang_Otsu_skimage,Ambang_Otsu_scratch,Selisih_Verifikasi,Luas_Kandidat_Otsu_ha,Luas_KeyBenson_Low (0.10)_ha,Luas_KeyBenson_ModLow (0.27)_ha,Luas_KeyBenson_ModHigh (0.44)_ha,Luas_KeyBenson_High (0.66)_ha
-Juni -> Juli 2026,2026-07,0.2467,0.2467,0.0,77.12,221.64,69.44,41.24,27.96
-Juli -> Agustus 2026,2026-08,0.3512,0.3512,0.0,168.48,243.56,182.76,156.84,132.4
-Agustus -> September 2026,2026-09,0.5947,0.5947,0.0,917.12,1150.2,950.96,924.48,910.64
-September -> Oktober 2026,2026-10,0.5479,0.5479,0.0,3097.6,4094.2,3693.56,3349.4,2787.4
+Periode,pair_key,Ambang_Otsu_skimage,Ambang_Otsu_scratch,Selisih_Verifikasi,Luas_Otsu_Mentah_ha,Luas_KeyBenson_Low_0.10_ha,Luas_KeyBenson_ModLow_0.27_ha,Luas_KeyBenson_ModHigh_0.44_ha,Luas_KeyBenson_High_0.66_ha
+Juli -> Agustus 2026,2026-08,0.2246,0.2246,0.0,683.16,1565.64,541.12,245.4,116.2
+Agustus -> September 2026,2026-09,0.3826,0.3826,0.0,1193.48,1758.72,1317.12,1141.4,962.24
+September -> Oktober 2026,2026-10,0.3753,0.3753,0.0,9638.84,13275.48,11078.4,8624.28,4466.92
+Utama: Juli -> Oktober 2026 (Pra-Pasca),2026-07_to_10,0.4094,0.4094,0.0,15873.48,20342.72,18540.88,15070.56,7987.84
