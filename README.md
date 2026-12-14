@@ -1,6 +1,6 @@
-# PCD_KARHUTLA_2026 — Pemetaan Area Terbakar Karhutla Kabupaten Ketapang (Kecamatan Kendawangan), Kalimantan Barat (Juli–Oktober 2026)
+# Deteksi dan Analisis Kuantitatif Sebaran Lahan Terbakar (Burn Scar) Menggunakan Citra Sentinel-2 L2A Berbasis Indeks dNBR dan Segmentasi Ambang Otomatis di Kabupaten Ketapang
 
-Pipeline Pengolahan Citra Digital (PCD) reprodusibel untuk pemetaan spatiotemporal area terbakar kebakaran hutan dan lahan (karhutla) di **Kecamatan Kendawangan, Kabupaten Ketapang, Kalimantan Barat** menggunakan citra **Copernicus Sentinel-2 Level-2A** (11 scene multi-tanggal, grid analitik 20 m `EPSG:32749`) dan data titik panas **NASA FIRMS VIIRS 375 m** (SNPP, NOAA-20, NOAA-21) periode Juli–Oktober 2026.
+Pipeline Pengolahan Citra Digital (PCD) reprodusibel — **Kelompok B10** (Program Studi Informatika, Institut Teknologi Kalimantan) — untuk deteksi dan analisis kuantitatif sebaran lahan terbakar (*burn scar*) di **Kabupaten Ketapang (Klaster Kecamatan Kendawangan), Kalimantan Barat** menggunakan citra **Copernicus Sentinel-2 Level-2A** (12 scene multi-tanggal, grid analitik 20 m `EPSG:32749`) dan data titik panas **NASA FIRMS VIIRS 375 m** (SNPP, NOAA-20, NOAA-21) periode Juli–Oktober 2026.
 
 ## Ringkasan Hasil Utama (Terverifikasi dari Data Aktual 2026)
 - **AOI:** 20 × 20 km terpotong batas administrasi Kab. Ketapang (Kecamatan Kendawangan), luas **37.886,92 ha** (`Final_AOI_Ketapang_2026.geojson`).
